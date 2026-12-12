@@ -1,0 +1,3 @@
+openai>=1.30.0
+openSeesPy>=3.7.1.2
+numpy>=1.24.0

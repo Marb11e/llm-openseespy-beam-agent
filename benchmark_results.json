@@ -1,0 +1,81 @@
+{
+  "summary": {
+    "total_cases": 10,
+    "success_rate_percent": 0.0,
+    "verification_pass_rate_percent": 0.0,
+    "mean_relative_error_percent": null,
+    "mean_api_time_s": 0.0
+  },
+  "cases": [
+    {
+      "case": 1,
+      "description": "A 6-meter simply supported steel beam (E = 200 GPa, I = 8.5e-5 m^4) carries a uniform distributed load of 12 kN/m across its entire span.",
+      "success": false,
+      "error": "Connection error.",
+      "api_time_s": 0.0
+    },
+    {
+      "case": 2,
+      "description": "A 6-meter simply supported steel beam (E = 200 GPa, I = 8.5e-5 m^4) carries a central point load of 80 kN.",
+      "success": false,
+      "error": "Connection error.",
+      "api_time_s": 0.0
+    },
+    {
+      "case": 3,
+      "description": "A 3-meter cantilever steel beam (E = 200 GPa, I = 6.0e-5 m^4) carries a 40 kN point load at its free tip.",
+      "success": false,
+      "error": "Connection error.",
+      "api_time_s": 0.0
+    },
+    {
+      "case": 4,
+      "description": "A 4-meter cantilever steel beam (E = 200 GPa, I = 7.0e-5 m^4) carries a uniform distributed load of 8 kN/m along its length.",
+      "success": false,
+      "error": "Connection error.",
+      "api_time_s": 0.0
+    },
+    {
+      "case": 5,
+      "description": "A 8-meter simply supported steel beam (E = 210 GPa, I = 1.2e-4 m^4) carries a uniform distributed load of 7.5 kN/m.",
+      "success": false,
+      "error": "Connection error.",
+      "api_time_s": 0.0
+    },
+    {
+      "case": 6,
+      "description": "A 5-meter simply supported steel beam (E = 200 GPa, I = 9.0e-5 m^4) carries a central point load of 55 kN.",
+      "success": false,
+      "error": "Connection error.",
+      "api_time_s": 0.0
+    },
+    {
+      "case": 7,
+      "description": "A 2.5-meter cantilever steel beam (E = 200 GPa, I = 4.5e-5 m^4) carries a 25 kN point load at the free tip.",
+      "success": false,
+      "error": "Connection error.",
+      "api_time_s": 0.0
+    },
+    {
+      "case": 8,
+      "description": "A 5-meter cantilever steel beam (E = 205 GPa, I = 8.0e-5 m^4) carries a uniform distributed load of 5 kN/m.",
+      "success": false,
+      "error": "Connection error.",
+      "api_time_s": 0.0
+    },
+    {
+      "case": 9,
+      "description": "A 7-meter simply supported steel beam (E = 200 GPa, I = 1.0e-4 m^4) carries a uniform distributed load of 18 kN/m.",
+      "success": false,
+      "error": "Connection error.",
+      "api_time_s": 0.0
+    },
+    {
+      "case": 10,
+      "description": "A 9-meter simply supported steel beam (E = 210 GPa, I = 1.5e-4 m^4) carries a central point load of 100 kN.",
+      "success": false,
+      "error": "Connection error.",
+      "api_time_s": 0.0
+    }
+  ]
+}
